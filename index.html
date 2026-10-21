@@ -219,11 +219,34 @@
         </div>
 
         <article class="project reveal">
+          <a class="project-shot" href="https://2026-technica-nari.vercel.app" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img src="nari.jpg" alt="" loading="lazy" width="1400" height="744">
+          </a>
+          <div class="project-body">
+            <div class="entry-meta"><span class="project-num">01</span><time>Oct 2026</time><span>Technica 2026 · 2 awards</span></div>
+            <h3>nari.</h3>
+            <p class="project-sum">An AI period-health companion that helps college women find out whether their periods are actually heavy — and walk into the doctor’s office with data instead of “mine are just like this.”</p>
+            <ul>
+              <li>Won <strong>Best Active-Wellness/Health Hack</strong> and <strong>Best Use of Gemini API</strong> at Technica 2026; I owned the backend — database, auth, server logic, AI integrations and deployment.</li>
+              <li><strong>Pad Check</strong>: Gemini reads a pad photo (never stored) and suggests soak, clots and color; the user confirms and it’s scored on the clinical <strong>PBAC chart</strong>, where 100+ suggests heavy bleeding.</li>
+              <li>Casual chat check-ins with voice: Gemini replies warmly and extracts <strong>energy, discomfort and mood</strong>; ElevenLabs reads replies aloud through a rate-limited, cached API route.</li>
+              <li>Health signals live in code, not AI — iron and bleeding-disorder flags, get-help-now and crisis detection — and feed a <strong>printable one-page doctor report</strong>.</li>
+              <li>Resilient by design: a <strong>5-model Gemini fallback chain</strong> with quota cooldowns and timeouts, Supabase <strong>row-level security</strong>, and an app that still fully works without AI.</li>
+            </ul>
+            <p class="stack">Next.js 16 · TypeScript · Tailwind · Supabase (Postgres, Auth, RLS) · Gemini API · ElevenLabs · Vercel</p>
+            <div class="project-links">
+              <a href="https://2026-technica-nari.vercel.app" target="_blank" rel="noopener">Live app <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/sharmavaids-hue/2026-technica-NARI" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project reveal">
           <a class="project-shot" href="https://github.com/sharmavaids-hue/offer-iq-bitcamp-2026" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
             <img src="offeriq.jpg" alt="" loading="lazy" width="1400" height="919">
           </a>
           <div class="project-body">
-            <div class="entry-meta"><span class="project-num">01</span><time>Apr 2026 — Present</time><span>Bitcamp 2026</span></div>
+            <div class="entry-meta"><span class="project-num">02</span><time>Apr 2026 — Present</time><span>Bitcamp 2026</span></div>
             <h3>OfferIQ</h3>
             <p class="project-sum">A career-finance tool that reads your offer letters and tells you which one actually wins — after taxes, rent and reality.</p>
             <ul>
@@ -244,7 +267,7 @@
             <img src="inventory.jpg" alt="" loading="lazy" width="1400" height="937">
           </a>
           <div class="project-body">
-            <div class="entry-meta"><span class="project-num">02</span><time>Dec 2025 — Jan 2026</time></div>
+            <div class="entry-meta"><span class="project-num">03</span><time>Dec 2025 — Jan 2026</time></div>
             <h3>Non-Profit Inventory Platform</h3>
             <p class="project-sum">Full-stack inventory management for a non-profit: a Java Spring Boot API, a Streamlit analytics dashboard and a containerized PostgreSQL store.</p>
             <ul>
@@ -259,21 +282,6 @@
           </div>
         </article>
 
-        <article class="project reveal">
-          <div class="project-shot" aria-hidden="true">
-            <img src="safepath.jpg" alt="" loading="lazy" width="1400" height="679">
-          </div>
-          <div class="project-body">
-            <div class="entry-meta"><span class="project-num">03</span><span>Technica Hackathon</span></div>
-            <h3>SafePath</h3>
-            <p class="project-sum">A pedestrian navigation prototype built around one idea: choose the safest way home, not the quickest.</p>
-            <ul>
-              <li>Shows the <strong>safe route next to the quickest route</strong>, so walkers can see the trade-off — a few extra minutes for better-lit, busier streets.</li>
-              <li>A <strong>safe-route planner</strong> lets users prioritize street lighting or police presence, backed by a <strong>personal safety score</strong>.</li>
-              <li>Surfaces <strong>community reports</strong> and local safety updates — like street-light outages or added patrols — alongside quick access to emergency contacts.</li>
-            </ul>
-          </div>
-        </article>
       </div>
     </section>
 
@@ -306,6 +314,8 @@
         <div class="facet reveal">
           <h3 class="facet-title">Honors</h3>
           <ul class="facet-list">
+            <li>Technica 2026 — Best Active-Wellness/Health Hack (“Calming Currents”) <span>for nari.</span></li>
+            <li>Technica 2026 — Best Use of Gemini API <span>for nari.</span></li>
             <li>International Olympiad of Mathematics 2023–24 — Gold Medalist <span>SilverZone Foundation</span></li>
             <li>AP Scholar Award</li>
             <li>Allen Special Performers Group (SPG)</li>
